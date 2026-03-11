@@ -12,6 +12,10 @@ body{
     background: linear-gradient(68.15deg, #2F2325 16.62%, #413838 85.61%);
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 .cabecalho{
     display: flex;
     flex-direction: row;
