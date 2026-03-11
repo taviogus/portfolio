@@ -80,6 +80,12 @@ body{
     font-size: 14px;
 }
 
+.conteudo-principal-escrito-botao:hover{
+    background-color: #050505;
+    color: #E9E9E9;
+    cursor: pointer;
+}
+
 .conteudo-principal-foto{
     width: 300px;
     height: 300px;
